@@ -1,0 +1,77 @@
+{
+  "name": "alpha-skills",
+  "version": "0.1.0",
+  "description": "Comprehensive quantitative factor development skills for Alpha Lab",
+  "author": "quant-lab",
+  "license": "MIT",
+  "repository": "https://github.com/quant-lab/alpha-skills",
+
+  "stats": {
+    "core_skills": 3,
+    "layer1_skills": 4,
+    "layer2_skills": 6,
+    "layer3_skills": 3,
+    "utility_skills": 3,
+    "total_skills": 19,
+    "agents": 3,
+    "commands": 5,
+    "templates": 3
+  },
+
+  "skills": {
+    "core": [
+      "alpha-router",
+      "alpha-data-guide",
+      "alpha-coding-standards"
+    ],
+    "layer1_data_mechanics": [
+      "m01-polars-basics",
+      "m02-factor-expressions",
+      "m03-grouping-aggregation",
+      "m04-null-handling"
+    ],
+    "layer2_factor_design": [
+      "m09-return-factors",
+      "m10-volume-factors",
+      "m11-quality-factors",
+      "m12-momentum-factors",
+      "m13-risk-factors",
+      "m14-factor-combination"
+    ],
+    "layer3_domain_constraints": [
+      "domain-stock-selection",
+      "domain-factor-research",
+      "domain-backtest"
+    ],
+    "utility": [
+      "rack-usage",
+      "polens-usage",
+      "ptrader-usage"
+    ]
+  },
+
+  "agents": [
+    "alpha-researcher",
+    "polars-expert",
+    "factor-evaluator"
+  ],
+
+  "commands": [
+    "alpha-info",
+    "factor-template",
+    "backtest-template",
+    "polens-report",
+    "rack-status"
+  ],
+
+  "compatibility": {
+    "alpha_lab_min_version": "1.0.0",
+    "polars_version": ">=1.0"
+  },
+
+  "last_updated": "2025-04-17",
+  "quality_checks": {
+    "skill_frontmatter": true,
+    "deep_content_present": true
+  }
+}
